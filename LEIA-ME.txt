@@ -1,0 +1,3 @@
+Le Métro Cosmique - site estático para o GitHub Pages.
+Suba TODOS os arquivos desta pasta (incluindo .nojekyll, se aparecer) na raiz do repositório.
+O jogo está em index.html; o resto são o ícone, o manifesto de app e o modo offline.
